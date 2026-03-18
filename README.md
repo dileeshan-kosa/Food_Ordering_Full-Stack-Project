@@ -97,11 +97,11 @@ Food Deliveriya operates on a serverless backend architecture utilizing Firebase
 * **Advanced RBAC:** Expand Role-Based Access Control to support intermediate administrative roles (e.g., separating "Kitchen Staff" views from "System Admin" financial views).
 * **Advanced Admin Analytics:** Expand the current dashboard's ChartJS implementation to include deep metrics like monthly revenue trends, peak order times, and top-selling categories.
 
------
+----
 
 ## 🧑‍💻 Author
 
 * [Dileeshan Kosala](https://github.com/dileeshan-kosa)
 
-```
+---
 ---
