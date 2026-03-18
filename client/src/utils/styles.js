@@ -110,16 +110,16 @@ export const randomData = [
   // Added two new items to make 8 total
   {
     id: 7,
-    imageURL: "/images/iced-coffee.jpg",
-    product_name: "Iced Coffee",
-    product_category: "drinks",
-    product_price: "5.00",
+    imageURL: "/images/graphs.jpg",
+    product_name: "Graphs.jpg",
+    product_category: "deserts",
+    product_price: "4.00",
   },
   {
     id: 8,
-    imageURL: "/images/pancakes.jpg",
-    product_name: "Pancakes",
-    product_category: "deserts",
-    product_price: "12.00",
+    imageURL: "/images/watermelon.jpg",
+    product_name: "Watermelon",
+    product_category: "fruits",
+    product_price: "6.00",
   },
 ];

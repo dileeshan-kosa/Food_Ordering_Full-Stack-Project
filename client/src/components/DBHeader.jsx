@@ -28,7 +28,7 @@ const DBHeader = () => {
   return (
     <div className="text-white w-full flex justify-between gap-3">
       <p className="text-2xl text-headingColor">
-        Welcome to ACTIVE PLATE{" "}
+        Welcome to Food Deliveriya{" "}
         {user?.name && (
           <span className="block text-base text-white">{`Hello ${user?.name}...!`}</span>
         )}

@@ -1,10 +1,15 @@
 import { motion } from "framer-motion";
-import React from "react";
+// import React from "react";
 import { delivery, heroBg } from "../assets";
 import { buttonClick, staggerFadeInOut } from "../animations";
 import { randomData } from "../utils/styles";
+import React, { useMemo } from "react";
 
 const Home = () => {
+  const shuffledData = useMemo(() => {
+    return [...randomData].sort(() => 0.5 - Math.random()).slice(0, 6);
+  }, []);
+
   return (
     <motion.div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
       <div className="flex flex-col items-start justify-start gap-6">
@@ -19,8 +24,8 @@ const Home = () => {
           <span className="text-orange-600"> Your City</span>
         </p>
         <p className="text-textColor text-lg">
-          Welcome to Food Deliveriya - where delicious meets nutritious! Browse our
-          wide selection of wholesome meals crafted to fuel your active
+          Welcome to Food Deliveriya - where delicious meets nutritious! Browse
+          our wide selection of wholesome meals crafted to fuel your active
           lifestyle. From hearty salads to protein-packed entrees, we've got
           something to satisfy every craving while keeping you energized and
           ready to conquer your day. Order now for a taste that's as good for
@@ -42,11 +47,38 @@ const Home = () => {
         />
 
         <div className=" w-full md:w-460 ml-0 flex flex-wrap items-center justify-center gap-4 gap-y-14">
-          {randomData &&
+          {/* {randomData &&
             randomData.map((data, i) => (
               <motion.div
                 key={i}
                 {...staggerFadeInOut(i)}
+                className="w-12 h-36 md:h-auto md:w-190 p-4 bg-lightOverlay backdrop-blur-md rounded-3xl flex flex-col items-center justify-center drop-shadow-lg"
+              >
+                <img
+                  src={data.imageURL}
+                  className="w-12 h-12 md:w-32 md:h-32 md:mt-16 object-contain"
+                  alt=""
+                />
+                <p className=" text-sm lg:text-xl font-semibold text-textColor">
+                  {data.product_name.slice(0, 14)}
+                </p>
+
+                <p className="text-[12px] text-center  md:text-base text-lighttextGray font-semibold  capitalize">
+                  {data.product_category}
+                </p>
+
+                <p className="text-sm  font-semibold text-headingColor">
+                  <span className="text-xs text-red-600">$</span>{" "}
+                  {data.product_price}
+                </p>
+              </motion.div>
+            ))} */}
+
+          {shuffledData &&
+            shuffledData.map((data, i) => (
+              <motion.div
+                {...staggerFadeInOut(i)}
+                key={data.id || i} // Moved key down here so it doesn't get overwritten
                 className="w-12 h-36 md:h-auto md:w-190 p-4 bg-lightOverlay backdrop-blur-md rounded-3xl flex flex-col items-center justify-center drop-shadow-lg"
               >
                 <img

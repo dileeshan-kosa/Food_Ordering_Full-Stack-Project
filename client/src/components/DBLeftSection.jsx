@@ -8,7 +8,7 @@ const DBLeftSection = () => {
     <div className="h-full py-12 flex flex-col bg-slate-800 backdrop-blur-md shadow-md min-w-210 w-300 gap-3">
       <NavLink to={"/"} className="flex items-center justify-start gap-4 px-6">
         <img src={Logo_01} className="w-12" alt="" />
-        <p className="font-semibold text-xl text-headingColor">ACTIVE PLATE</p>
+        <p className="font-semibold text-xl text-headingColor">Food Deliveriya</p>
       </NavLink>
 
       <hr />
